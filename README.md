@@ -1,78 +1,64 @@
-
 <img width="256" height="256" alt="anathema core" src="https://github.com/user-attachments/assets/d6601856-1c14-4003-8c61-a2e78a501299" />
 
 # Anathema-Core
 
-**Canonical core specification of the Anathema cybernetic system.**  
-A bounded substrate where intelligence may operate, but never govern.
+**Conceptual architectural specification for the Anathema bounded-substrate model.**
+A bounded architecture where reasoning operates without overriding structural invariants.
 
-Anathema-Core is a **non-executable**, **non-agentic**, and **structural** repository.
-It defines the canonical architectural basis of **Anathema**: a cybernetic safety framework built on **security by impossibility**, not alignment by intention.
+Anathema-Core is a **non-executable**, **non-agentic**, documentation-only
+specification repository. It outlines the architectural thesis behind
+**Anathema**: treating safety boundaries as structural properties of the
+substrate rather than relying solely on behavioral alignment or intent.
 
 ---
 
-## What this repository is
+## What This Repository Is
 
-Anathema-Core is the **theoretical and canonical nucleus** of the Anathema project.
-
-It defines:
+Anathema-Core is the **conceptual architecture reference** of the Anathema
+project. It documents:
 
 - foundational assumptions
-- structural invariants
+- structural design invariants
 - architectural constraints
-- state models
-- failure boundaries
-- formal safety claims
-- embodiment limits
-- present-only perception assumptions
+- state models and failure boundaries
+- embodiment and operational envelope assumptions
+- present-only perception constraints
 
-This repository is intended to serve as the **reference layer** for anyone studying, auditing, critiquing, or building systems derived from the Anathema architecture.
-
----
-
-## Core thesis
-
-Anathema starts from a simple claim:
-
-> Dangerous behavior should not merely be discouraged.  
-> It should be made structurally impossible.
-
-Instead of trusting goals, values, prompts, supervision, or post-hoc control,
-Anathema treats safety as a **property of architecture**.
-
-The main idea is:
-
-- cognition is never trusted by default,
-- physical and systemic invariants are non-negotiable,
-- capability is bounded at the substrate level,
-- unsafe transitions are not “forbidden” — they are **unreachable**.
+This repository serves as a readable reference layer for anyone reviewing,
+critiquing, or building systems inspired by the Anathema architecture.
 
 ---
 
-## Design orientation
+## Core Thesis
 
-Anathema is based on several key ideas:
+Anathema starts from a simple engineering claim:
 
-- **Present-only operation**  
-  No future simulation, no long-horizon planning, no reward-maximizing cognition as safety foundation.
+> High-risk transitions should not merely be discouraged at the prompt or policy layer.
+> Within an enforced boundary, they should be structurally unrepresentable.
 
-- **Structural security**  
-  Safety does not come from behavioral compliance. It comes from material and systemic constraints.
+Instead of trusting goals, prompts, supervision, or post-hoc filtering alone,
+Anathema treats critical boundaries as **properties of architecture**:
 
-- **Fail-closed embodiment**  
-  When limits are reached or uncertainty appears, capability contracts rather than escalates.
-
-- **Invariant-first architecture**  
-  Invariants are not policies or suggestions. They define the conditions under which the system may continue to exist.
-
-- **Cognition is subordinate to substrate**  
-  Intelligence may propose, but never override the body, the envelope, or the invariant layer.
+- probabilistic cognition is never trusted by default,
+- substrate and systemic invariants are enforced outside the reasoning layer,
+- capability is explicitly bounded,
+- inadmissible transitions are excluded from the reachable state space.
 
 ---
 
-## Repository contents
+## Design Orientation
 
-This repository includes canonical documents such as:
+- **Present-only boundary checks** — boundary enforcement does not depend on speculative future simulation or reward-maximizing cognition.
+- **Structural security** — safety boundaries come from explicit architectural constraints rather than behavioral compliance.
+- **Fail-closed contraction** — when limits are reached or inputs are ambiguous, capability contracts rather than escalates.
+- **Invariant-first architecture** — invariants define explicit operating conditions rather than soft suggestions.
+- **Cognition subordinate to substrate** — intelligence may propose actions, never override the enforced envelope.
+
+---
+
+## Repository Contents
+
+Key specification documents in this repository:
 
 - `FOUNDATIONAL_SPEC.md`
 - `ANATHEMA_CORE.md`
@@ -90,83 +76,42 @@ This repository includes canonical documents such as:
 - `MANIFEST.md`
 - `NOTICE.md`
 
-Together, these documents define the **canonical core** of Anathema.
-
 ---
 
-## What this repository is not
+## What This Repository Is Not
 
 This repository is **not**:
 
-- a chatbot
-- an agent runtime
+- a chatbot or agent runtime
 - a robotics control stack
-- a product demo
-- a prompt framework
-- a training pipeline
-- an alignment layer
-- a deployment promise
-
-It does not claim to provide safety through supervision, fine-tuning, governance, or intent modeling.
+- a production deployment promise
+- a prompt framework or model training pipeline
+- a claim of universal physical impossibility outside the enforced boundary
 
 ---
 
-## Intended audience
+## Intended Audience
 
-Anathema-Core is written for:
-
-- AI safety researchers
-- cybernetics researchers
-- systems architects
-- robotics and embodiment researchers
-- security engineers
-- formal methods readers
-- skeptics interested in falsifiable safety claims
+- AI safety and systems researchers
+- systems and security architects
+- formal methods and state-machine engineers
+- skeptics interested in explicit, falsifiable architectural claims
 
 ---
 
-## Canonical status
+## Specification Status
 
-This repository is the **canonical documentation layer** of Anathema-Core.
+- **Status**: Conceptual architectural specification (documentation-only)
+- **Execution status**: Non-executable
+- **Scope**: Structural / falsifiable software-and-substrate design model
 
-The purpose of the canon is not to create governance.
-Its purpose is to preserve **structural coherence**.
-
-If a derivative system changes the architectural basis — for example by reintroducing command authority, speculative perception, governance-based safety, or cognition-over-substrate control — it should be treated as **non-canonical**.
+Concrete executable implementations and live cryptographic verification live in
+downstream repositories and at [corexalt.com/wmw](https://www.corexalt.com/wmw).
 
 ---
 
 ## Licensing
 
-This repository uses a **dual-license model**:
-
-- **MIT** for general repository use, permissive redistribution, and compatible open work
-- **CSL-1.0** for canonical structural documents and name/coherence protection of the canon
-
-See:
-
-- `LICENSE`
-- `LICENSE_MIT.md`
-- `LICENSE_CSL-1.0.md`
-- `NOTICE.md`
-
----
-
-## Status
-
-**Status:** Canonical core / documentation layer  
-**Maturity:** Conceptual and architectural  
-**Execution status:** Non-executable  
-**Safety claim type:** Structural / falsifiable / embodiment-based
-
-Anathema does not claim moral alignment.
-It claims that beyond defined limits, escalation should become **physically or structurally impossible**.
-
----
-
-## Final statement
-
-> A safe system is not one that behaves well.  
-> It is one that cannot cross catastrophic thresholds.
-
-Anathema-Core exists to define, expose, and freeze that claim in architectural form.
+See [LICENSING.md](./LICENSING.md), [LICENSE](./LICENSE),
+[LICENSE_MIT.md](./LICENSE_MIT.md), [LICENSE_CSL-1.0.md](./LICENSE_CSL-1.0.md),
+and [NOTICE.md](./NOTICE.md).
